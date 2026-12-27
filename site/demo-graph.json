@@ -1,0 +1,1312 @@
+{
+  "format": "agent-memory-mcp-graph",
+  "version": 1,
+  "exported_at": "2026-12-27T08:05:29+00:00",
+  "project": "",
+  "nodes": [
+    {
+      "id": "ent_00574184e6f1454a",
+      "label": "agent-memory-mcp setup cursor --write",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_010b119e64174555",
+      "label": "MemoryStore",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_06af6050d1684cd6",
+      "label": "memory_search",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_09167e7cf7914043",
+      "label": "OperationalError",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_150e8ade0d2e4a02",
+      "label": "memory_supersede",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_170b67dee8924ca5",
+      "label": "bug-fts5-match",
+      "kind": "entity",
+      "entity_kind": "bug",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_1bbd988fbc0549b9",
+      "label": "src/agent_memory_mcp/store.py",
+      "kind": "entity",
+      "entity_kind": "file",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_35ffacbddd30402b",
+      "label": "site/",
+      "kind": "entity",
+      "entity_kind": "file",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_44e9cbe107d14423",
+      "label": "cli",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_4d3304dee3f040d1",
+      "label": "pip install agent-memory-mcp",
+      "kind": "entity",
+      "entity_kind": "tool",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_4da0b9accb9b4ea5",
+      "label": "~/.agent-memory-mcp/memory.db",
+      "kind": "entity",
+      "entity_kind": "file",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_62f274785f284004",
+      "label": "memory_context_pack",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_74389a7b890341ab",
+      "label": "AGENT_MEMORY_DB",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_7d586c836a9648e6",
+      "label": "--db",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_83ec581cc771441a",
+      "label": "Three.js",
+      "kind": "entity",
+      "entity_kind": "file",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_a351686d4ad54562",
+      "label": "entities",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_a52a0247f9474765",
+      "label": "ui",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_a79dcae420ce4f64",
+      "label": "mcp",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_a7e5d6a1a0274722",
+      "label": "memory_store",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_ac1118f664c1409f",
+      "label": "agent-memory-mcp export --format graph",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_aeff7876642f43a3",
+      "label": "Claude Code",
+      "kind": "entity",
+      "entity_kind": "tool",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_b40bd5b2cf2240ae",
+      "label": "Cursor",
+      "kind": "entity",
+      "entity_kind": "tool",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_baefbde262184059",
+      "label": "FTS5",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_bc47ba316cb84f93",
+      "label": "uvx agent-memory-mcp serve",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_c210c281b3b74330",
+      "label": "superseded_by",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_c2f58ac64af74854",
+      "label": "relations",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_d4e4306f1ebc4a86",
+      "label": "site/app.js",
+      "kind": "entity",
+      "entity_kind": "file",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_dc460905f1804c62",
+      "label": "journal_mode",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_ded2542e623049fd",
+      "label": "auth",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_e04f877a87a944e2",
+      "label": "project-scope",
+      "kind": "entity",
+      "entity_kind": "concept",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_ed722b0ce6154652",
+      "label": "SQLite",
+      "kind": "entity",
+      "entity_kind": "tool",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "ent_fcbca4958ac54da7",
+      "label": "agent-memory-mcp",
+      "kind": "entity",
+      "entity_kind": "repo",
+      "project": "agent-memory-mcp",
+      "hop": 0
+    },
+    {
+      "id": "mem_0e35fcf255194cab",
+      "label": "Never require cloud keys for core memory",
+      "kind": "memory",
+      "memory_type": "guardrail",
+      "project": "agent-memory-mcp",
+      "importance": 1.0,
+      "status": "active"
+    },
+    {
+      "id": "mem_6bfd6420af3a42e4",
+      "label": "WAL SQLite + FTS5 + entity graph",
+      "kind": "memory",
+      "memory_type": "architecture",
+      "project": "agent-memory-mcp",
+      "importance": 0.95,
+      "status": "active"
+    },
+    {
+      "id": "mem_ee26b6c324a84c9d",
+      "label": "Use newline-delimited JSON-RPC for MCP stdio",
+      "kind": "memory",
+      "memory_type": "decision",
+      "project": "agent-memory-mcp",
+      "importance": 0.9,
+      "status": "active"
+    },
+    {
+      "id": "mem_cef5592b44da4d1b",
+      "label": "Supersede stale decisions instead of deleting them",
+      "kind": "memory",
+      "memory_type": "decision",
+      "project": "agent-memory-mcp",
+      "importance": 0.88,
+      "status": "active"
+    },
+    {
+      "id": "mem_6045b8e352ab4832",
+      "label": "Sanitize FTS5 MATCH queries",
+      "kind": "memory",
+      "memory_type": "bugfix",
+      "project": "agent-memory-mcp",
+      "importance": 0.82,
+      "status": "active"
+    },
+    {
+      "id": "mem_97d3765026ba496a",
+      "label": "memory_context_pack beat dumping full history",
+      "kind": "memory",
+      "memory_type": "tool_outcome",
+      "project": "agent-memory-mcp",
+      "importance": 0.8,
+      "status": "active"
+    },
+    {
+      "id": "mem_a05afbf5a4af4786",
+      "label": "Prefer project-scoped recall",
+      "kind": "memory",
+      "memory_type": "preference",
+      "project": "agent-memory-mcp",
+      "importance": 0.75,
+      "status": "active"
+    },
+    {
+      "id": "mem_a97679212ba44658",
+      "label": "3D graph UI reads exported graph JSON",
+      "kind": "memory",
+      "memory_type": "architecture",
+      "project": "agent-memory-mcp",
+      "importance": 0.72,
+      "status": "active"
+    },
+    {
+      "id": "mem_7100260aae2e4d36",
+      "label": "Session: wired Cursor MCP and verified recall",
+      "kind": "memory",
+      "memory_type": "episode",
+      "project": "agent-memory-mcp",
+      "importance": 0.7,
+      "status": "active"
+    },
+    {
+      "id": "mem_dea7e2f18bf446bb",
+      "label": "Default database path",
+      "kind": "memory",
+      "memory_type": "fact",
+      "project": "agent-memory-mcp",
+      "importance": 0.65,
+      "status": "active"
+    }
+  ],
+  "edges": [
+    {
+      "id": "rel_fe920b3a202c477a",
+      "source": "ent_00574184e6f1454a",
+      "target": "ent_06af6050d1684cd6",
+      "relation": "related_to",
+      "weight": 0.4
+    },
+    {
+      "id": "rel_8dea93b8caa343b7",
+      "source": "ent_00574184e6f1454a",
+      "target": "ent_b40bd5b2cf2240ae",
+      "relation": "related_to",
+      "weight": 0.4
+    },
+    {
+      "id": "rel_21dafaa0cea64105",
+      "source": "ent_00574184e6f1454a",
+      "target": "ent_fcbca4958ac54da7",
+      "relation": "related_to",
+      "weight": 0.4
+    },
+    {
+      "id": "rel_a6f0ea57020445e9",
+      "source": "ent_010b119e64174555",
+      "target": "ent_baefbde262184059",
+      "relation": "uses",
+      "weight": 1.0
+    },
+    {
+      "id": "rel_1a73c8db52b148a5",
+      "source": "ent_010b119e64174555",
+      "target": "ent_fcbca4958ac54da7",
+      "relation": "owned_by",
+      "weight": 1.0
+    },
+    {
+      "id": "rel_cd2579c93de14f19",
+      "source": "ent_150e8ade0d2e4a02",
+      "target": "ent_010b119e64174555",
+      "relation": "uses",
+      "weight": 1.0
+    },
+    {
+      "id": "rel_f15e2cdd847746b0",
+      "source": "ent_170b67dee8924ca5",
+      "target": "ent_baefbde262184059",
+      "relation": "fixes",
+      "weight": 1.0
+    },
+    {
+      "id": "rel_8d410c4a1ff74fb6",
+      "source": "ent_1bbd988fbc0549b9",
+      "target": "ent_010b119e64174555",
+      "relation": "owned_by",
+      "weight": 1.0
+    },
+    {
+      "id": "rel_397b67846fd1456f",
+      "source": "ent_4da0b9accb9b4ea5",
+      "target": "ent_74389a7b890341ab",
+      "relation": "related_to",
+      "weight": 0.4
+    },
+    {
+      "id": "rel_9bd8441bbd624361",
+      "source": "ent_4da0b9accb9b4ea5",
+      "target": "ent_7d586c836a9648e6",
+      "relation": "related_to",
+      "weight": 0.4
+    },
+    {
+      "id": "rel_23e48a7b1ed44082",
+      "source": "ent_62f274785f284004",
+      "target": "ent_06af6050d1684cd6",
+      "relation": "uses",
+      "weight": 1.0
+    },
+    {
+      "id": "rel_e707c722cf2449d8",
+      "source": "ent_83ec581cc771441a",
+      "target": "ent_ed722b0ce6154652",
+      "relation": "related_to",
+      "weight": 0.4
+    },
+    {
+      "id": "rel_3f42397608674f7e",
+      "source": "ent_83ec581cc771441a",
+      "target": "ent_fcbca4958ac54da7",
+      "relation": "related_to",
+      "weight": 0.4
+    },
+    {
+      "id": "rel_dd10a9eed21f46e0",
+      "source": "ent_aeff7876642f43a3",
+      "target": "ent_a79dcae420ce4f64",
+      "relation": "uses",
+      "weight": 1.0
+    },
+    {
+      "id": "rel_9f7eff4a274942ad",
+      "source": "ent_b40bd5b2cf2240ae",
+      "target": "ent_a79dcae420ce4f64",
+      "relation": "uses",
+      "weight": 1.0
+    },
+    {
+      "id": "rel_d7c24307793b4a04",
+      "source": "ent_d4e4306f1ebc4a86",
+      "target": "ent_83ec581cc771441a",
+      "relation": "uses",
+      "weight": 1.0
+    },
+    {
+      "id": "rel_91040a83a6df491b",
+      "source": "ent_ded2542e623049fd",
+      "target": "ent_06af6050d1684cd6",
+      "relation": "related_to",
+      "weight": 0.4
+    },
+    {
+      "id": "rel_6f2656ca7b4d4ffe",
+      "source": "ent_ded2542e623049fd",
+      "target": "ent_44e9cbe107d14423",
+      "relation": "related_to",
+      "weight": 0.4
+    },
+    {
+      "id": "rel_1fb3990e2b4c4a2a",
+      "source": "ent_ded2542e623049fd",
+      "target": "ent_a52a0247f9474765",
+      "relation": "related_to",
+      "weight": 0.4
+    },
+    {
+      "id": "rel_4d948ca9e87147e5",
+      "source": "ent_ded2542e623049fd",
+      "target": "ent_a7e5d6a1a0274722",
+      "relation": "related_to",
+      "weight": 0.4
+    },
+    {
+      "id": "rel_724c07ea35874659",
+      "source": "ent_ded2542e623049fd",
+      "target": "ent_e04f877a87a944e2",
+      "relation": "related_to",
+      "weight": 0.4
+    },
+    {
+      "id": "rel_eb31011223de4756",
+      "source": "ent_fcbca4958ac54da7",
+      "target": "ent_a79dcae420ce4f64",
+      "relation": "uses",
+      "weight": 1.0
+    },
+    {
+      "id": "rel_4d463025da934cea",
+      "source": "ent_fcbca4958ac54da7",
+      "target": "ent_ed722b0ce6154652",
+      "relation": "depends_on",
+      "weight": 1.0
+    },
+    {
+      "id": "me_mem_7100260aae2e4d36_ent_00574184e6f1454a",
+      "source": "mem_7100260aae2e4d36",
+      "target": "ent_00574184e6f1454a",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_6bfd6420af3a42e4_ent_010b119e64174555",
+      "source": "mem_6bfd6420af3a42e4",
+      "target": "ent_010b119e64174555",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_cef5592b44da4d1b_ent_010b119e64174555",
+      "source": "mem_cef5592b44da4d1b",
+      "target": "ent_010b119e64174555",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_a05afbf5a4af4786_ent_06af6050d1684cd6",
+      "source": "mem_a05afbf5a4af4786",
+      "target": "ent_06af6050d1684cd6",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_97d3765026ba496a_ent_06af6050d1684cd6",
+      "source": "mem_97d3765026ba496a",
+      "target": "ent_06af6050d1684cd6",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_7100260aae2e4d36_ent_06af6050d1684cd6",
+      "source": "mem_7100260aae2e4d36",
+      "target": "ent_06af6050d1684cd6",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_6045b8e352ab4832_ent_09167e7cf7914043",
+      "source": "mem_6045b8e352ab4832",
+      "target": "ent_09167e7cf7914043",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_cef5592b44da4d1b_ent_150e8ade0d2e4a02",
+      "source": "mem_cef5592b44da4d1b",
+      "target": "ent_150e8ade0d2e4a02",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_6045b8e352ab4832_ent_170b67dee8924ca5",
+      "source": "mem_6045b8e352ab4832",
+      "target": "ent_170b67dee8924ca5",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_6bfd6420af3a42e4_ent_1bbd988fbc0549b9",
+      "source": "mem_6bfd6420af3a42e4",
+      "target": "ent_1bbd988fbc0549b9",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_a97679212ba44658_ent_35ffacbddd30402b",
+      "source": "mem_a97679212ba44658",
+      "target": "ent_35ffacbddd30402b",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_a05afbf5a4af4786_ent_44e9cbe107d14423",
+      "source": "mem_a05afbf5a4af4786",
+      "target": "ent_44e9cbe107d14423",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_ee26b6c324a84c9d_ent_4d3304dee3f040d1",
+      "source": "mem_ee26b6c324a84c9d",
+      "target": "ent_4d3304dee3f040d1",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_6bfd6420af3a42e4_ent_4da0b9accb9b4ea5",
+      "source": "mem_6bfd6420af3a42e4",
+      "target": "ent_4da0b9accb9b4ea5",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_dea7e2f18bf446bb_ent_4da0b9accb9b4ea5",
+      "source": "mem_dea7e2f18bf446bb",
+      "target": "ent_4da0b9accb9b4ea5",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_97d3765026ba496a_ent_62f274785f284004",
+      "source": "mem_97d3765026ba496a",
+      "target": "ent_62f274785f284004",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_dea7e2f18bf446bb_ent_74389a7b890341ab",
+      "source": "mem_dea7e2f18bf446bb",
+      "target": "ent_74389a7b890341ab",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_dea7e2f18bf446bb_ent_7d586c836a9648e6",
+      "source": "mem_dea7e2f18bf446bb",
+      "target": "ent_7d586c836a9648e6",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_0e35fcf255194cab_ent_83ec581cc771441a",
+      "source": "mem_0e35fcf255194cab",
+      "target": "ent_83ec581cc771441a",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_a97679212ba44658_ent_83ec581cc771441a",
+      "source": "mem_a97679212ba44658",
+      "target": "ent_83ec581cc771441a",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_6bfd6420af3a42e4_ent_a351686d4ad54562",
+      "source": "mem_6bfd6420af3a42e4",
+      "target": "ent_a351686d4ad54562",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_a05afbf5a4af4786_ent_a52a0247f9474765",
+      "source": "mem_a05afbf5a4af4786",
+      "target": "ent_a52a0247f9474765",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_ee26b6c324a84c9d_ent_a79dcae420ce4f64",
+      "source": "mem_ee26b6c324a84c9d",
+      "target": "ent_a79dcae420ce4f64",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_a05afbf5a4af4786_ent_a7e5d6a1a0274722",
+      "source": "mem_a05afbf5a4af4786",
+      "target": "ent_a7e5d6a1a0274722",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_a97679212ba44658_ent_ac1118f664c1409f",
+      "source": "mem_a97679212ba44658",
+      "target": "ent_ac1118f664c1409f",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_ee26b6c324a84c9d_ent_aeff7876642f43a3",
+      "source": "mem_ee26b6c324a84c9d",
+      "target": "ent_aeff7876642f43a3",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_ee26b6c324a84c9d_ent_b40bd5b2cf2240ae",
+      "source": "mem_ee26b6c324a84c9d",
+      "target": "ent_b40bd5b2cf2240ae",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_7100260aae2e4d36_ent_b40bd5b2cf2240ae",
+      "source": "mem_7100260aae2e4d36",
+      "target": "ent_b40bd5b2cf2240ae",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_6bfd6420af3a42e4_ent_baefbde262184059",
+      "source": "mem_6bfd6420af3a42e4",
+      "target": "ent_baefbde262184059",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_6045b8e352ab4832_ent_baefbde262184059",
+      "source": "mem_6045b8e352ab4832",
+      "target": "ent_baefbde262184059",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_ee26b6c324a84c9d_ent_bc47ba316cb84f93",
+      "source": "mem_ee26b6c324a84c9d",
+      "target": "ent_bc47ba316cb84f93",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_cef5592b44da4d1b_ent_c210c281b3b74330",
+      "source": "mem_cef5592b44da4d1b",
+      "target": "ent_c210c281b3b74330",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_6bfd6420af3a42e4_ent_c2f58ac64af74854",
+      "source": "mem_6bfd6420af3a42e4",
+      "target": "ent_c2f58ac64af74854",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_a97679212ba44658_ent_d4e4306f1ebc4a86",
+      "source": "mem_a97679212ba44658",
+      "target": "ent_d4e4306f1ebc4a86",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_97d3765026ba496a_ent_dc460905f1804c62",
+      "source": "mem_97d3765026ba496a",
+      "target": "ent_dc460905f1804c62",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_a05afbf5a4af4786_ent_ded2542e623049fd",
+      "source": "mem_a05afbf5a4af4786",
+      "target": "ent_ded2542e623049fd",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_a05afbf5a4af4786_ent_e04f877a87a944e2",
+      "source": "mem_a05afbf5a4af4786",
+      "target": "ent_e04f877a87a944e2",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_0e35fcf255194cab_ent_ed722b0ce6154652",
+      "source": "mem_0e35fcf255194cab",
+      "target": "ent_ed722b0ce6154652",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_0e35fcf255194cab_ent_fcbca4958ac54da7",
+      "source": "mem_0e35fcf255194cab",
+      "target": "ent_fcbca4958ac54da7",
+      "relation": "mentions",
+      "weight": 0.6
+    },
+    {
+      "id": "me_mem_7100260aae2e4d36_ent_fcbca4958ac54da7",
+      "source": "mem_7100260aae2e4d36",
+      "target": "ent_fcbca4958ac54da7",
+      "relation": "mentions",
+      "weight": 0.6
+    }
+  ],
+  "memories": [
+    {
+      "id": "mem_0e35fcf255194cab",
+      "memory_type": "guardrail",
+      "title": "Never require cloud keys for core memory",
+      "content": "agent-memory-mcp must stay local-first. Core store, search, graph, CLI, and MCP stdio server work with zero API keys and no network. Optional UI assets may load Three.js from a CDN, but memory never leaves SQLite unless the user exports it.",
+      "project": "agent-memory-mcp",
+      "tags": [
+        "guardrail",
+        "local-first",
+        "privacy"
+      ],
+      "importance": 1.0,
+      "status": "active",
+      "superseded_by": null,
+      "supersede_reason": null,
+      "source": "demo",
+      "metadata": {},
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "updated_at": "2026-12-27T08:05:29+00:00",
+      "accessed_at": null,
+      "access_count": 0
+    },
+    {
+      "id": "mem_6bfd6420af3a42e4",
+      "memory_type": "architecture",
+      "title": "WAL SQLite + FTS5 + entity graph",
+      "content": "The engine stores typed memories in SQLite WAL mode at `~/.agent-memory-mcp/memory.db`. Hybrid recall combines FTS5 BM25, recency decay, importance weighting, and 1-hop/2-hop graph expansion over `entities` and `relations`. MCP tools talk to `MemoryStore` directly.",
+      "project": "agent-memory-mcp",
+      "tags": [
+        "architecture",
+        "sqlite",
+        "fts5",
+        "graph"
+      ],
+      "importance": 0.95,
+      "status": "active",
+      "superseded_by": null,
+      "supersede_reason": null,
+      "source": "demo",
+      "metadata": {},
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "updated_at": "2026-12-27T08:05:29+00:00",
+      "accessed_at": null,
+      "access_count": 0
+    },
+    {
+      "id": "mem_ee26b6c324a84c9d",
+      "memory_type": "decision",
+      "title": "Use newline-delimited JSON-RPC for MCP stdio",
+      "content": "Decision: implement a zero-bloat MCP JSON-RPC 2.0 stdio server using newline-delimited messages per the MCP spec. Support Content-Length framing as a compatibility fallback. No mandatory `mcp` SDK dependency so `pip install agent-memory-mcp` and `uvx agent-memory-mcp serve` work out of the box for Cursor, Claude Code, Codex, and Gemini CLI.",
+      "project": "agent-memory-mcp",
+      "tags": [
+        "decision",
+        "mcp",
+        "stdio"
+      ],
+      "importance": 0.9,
+      "status": "active",
+      "superseded_by": null,
+      "supersede_reason": null,
+      "source": "demo",
+      "metadata": {},
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "updated_at": "2026-12-27T08:05:29+00:00",
+      "accessed_at": null,
+      "access_count": 0
+    },
+    {
+      "id": "mem_cef5592b44da4d1b",
+      "memory_type": "decision",
+      "title": "Supersede stale decisions instead of deleting them",
+      "content": "Decision: when a fact or architecture choice changes, call memory_supersede with a reason. The old row stays as status=superseded with superseded_by set, and default search only returns active memories. History remains exportable.",
+      "project": "agent-memory-mcp",
+      "tags": [
+        "decision",
+        "supersede"
+      ],
+      "importance": 0.88,
+      "status": "active",
+      "superseded_by": null,
+      "supersede_reason": null,
+      "source": "demo",
+      "metadata": {},
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "updated_at": "2026-12-27T08:05:29+00:00",
+      "accessed_at": null,
+      "access_count": 0
+    },
+    {
+      "id": "mem_6045b8e352ab4832",
+      "memory_type": "bugfix",
+      "title": "Sanitize FTS5 MATCH queries",
+      "content": "Bugfix: raw user queries containing quotes or punctuation broke FTS5 MATCH. Tokenize to alphanumeric terms, wrap each token in quotes, and join with OR. Empty queries fall back to recency listing instead of raising OperationalError.",
+      "project": "agent-memory-mcp",
+      "tags": [
+        "bugfix",
+        "fts5",
+        "search"
+      ],
+      "importance": 0.82,
+      "status": "active",
+      "superseded_by": null,
+      "supersede_reason": null,
+      "source": "demo",
+      "metadata": {},
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "updated_at": "2026-12-27T08:05:29+00:00",
+      "accessed_at": null,
+      "access_count": 0
+    },
+    {
+      "id": "mem_97d3765026ba496a",
+      "memory_type": "tool_outcome",
+      "title": "memory_context_pack beat dumping full history",
+      "content": "Tool outcome: calling memory_context_pack with a 1200 token budget produced a usable briefing (guardrails, architecture, latest decisions). Dumping memory_search limit=50 flooded the prompt and the agent re-litigated a superseded SQLite journal_mode decision.",
+      "project": "agent-memory-mcp",
+      "tags": [
+        "tool_outcome",
+        "context"
+      ],
+      "importance": 0.8,
+      "status": "active",
+      "superseded_by": null,
+      "supersede_reason": null,
+      "source": "demo",
+      "metadata": {},
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "updated_at": "2026-12-27T08:05:29+00:00",
+      "accessed_at": null,
+      "access_count": 0
+    },
+    {
+      "id": "mem_a05afbf5a4af4786",
+      "memory_type": "preference",
+      "title": "Prefer project-scoped recall",
+      "content": "When an agent is working in a repo, pass `project` on every memory_store and memory_search call. Cross-project leakage creates false recalls. Tags stay optional but useful for `auth`, `cli`, and `ui` slices.",
+      "project": "agent-memory-mcp",
+      "tags": [
+        "preference",
+        "scoping"
+      ],
+      "importance": 0.75,
+      "status": "active",
+      "superseded_by": null,
+      "supersede_reason": null,
+      "source": "demo",
+      "metadata": {},
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "updated_at": "2026-12-27T08:05:29+00:00",
+      "accessed_at": null,
+      "access_count": 0
+    },
+    {
+      "id": "mem_a97679212ba44658",
+      "memory_type": "architecture",
+      "title": "3D graph UI reads exported graph JSON",
+      "content": "The static site in `site/` renders a Three.js knowledge graph. Users can drop `agent-memory-mcp export --format graph` JSON into the browser. Nodes are memories and entities; edges are typed relations plus mention links.",
+      "project": "agent-memory-mcp",
+      "tags": [
+        "architecture",
+        "ui",
+        "threejs"
+      ],
+      "importance": 0.72,
+      "status": "active",
+      "superseded_by": null,
+      "supersede_reason": null,
+      "source": "demo",
+      "metadata": {},
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "updated_at": "2026-12-27T08:05:29+00:00",
+      "accessed_at": null,
+      "access_count": 0
+    },
+    {
+      "id": "mem_7100260aae2e4d36",
+      "memory_type": "episode",
+      "title": "Session: wired Cursor MCP and verified recall",
+      "content": "Episode: initialized the DB, ran `agent-memory-mcp setup cursor --write`, restarted Cursor, stored an architecture memory, then opened a new chat. memory_search recalled the WAL + FTS5 decision without the user restating it.",
+      "project": "agent-memory-mcp",
+      "tags": [
+        "episode",
+        "cursor",
+        "session"
+      ],
+      "importance": 0.7,
+      "status": "active",
+      "superseded_by": null,
+      "supersede_reason": null,
+      "source": "demo",
+      "metadata": {},
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "updated_at": "2026-12-27T08:05:29+00:00",
+      "accessed_at": null,
+      "access_count": 0
+    },
+    {
+      "id": "mem_dea7e2f18bf446bb",
+      "memory_type": "fact",
+      "title": "Default database path",
+      "content": "Fact: the default database is `~/.agent-memory-mcp/memory.db`. Override with `--db` or the `AGENT_MEMORY_DB` environment variable. The parent directory is created on first connect.",
+      "project": "agent-memory-mcp",
+      "tags": [
+        "fact",
+        "config"
+      ],
+      "importance": 0.65,
+      "status": "active",
+      "superseded_by": null,
+      "supersede_reason": null,
+      "source": "demo",
+      "metadata": {},
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "updated_at": "2026-12-27T08:05:29+00:00",
+      "accessed_at": null,
+      "access_count": 0
+    }
+  ],
+  "entities": [
+    {
+      "id": "ent_00574184e6f1454a",
+      "name": "agent-memory-mcp setup cursor --write",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_010b119e64174555",
+      "name": "MemoryStore",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_06af6050d1684cd6",
+      "name": "memory_search",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_09167e7cf7914043",
+      "name": "OperationalError",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_150e8ade0d2e4a02",
+      "name": "memory_supersede",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_170b67dee8924ca5",
+      "name": "bug-fts5-match",
+      "kind": "bug",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_1bbd988fbc0549b9",
+      "name": "src/agent_memory_mcp/store.py",
+      "kind": "file",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_35ffacbddd30402b",
+      "name": "site/",
+      "kind": "file",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_44e9cbe107d14423",
+      "name": "cli",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_4d3304dee3f040d1",
+      "name": "pip install agent-memory-mcp",
+      "kind": "tool",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_4da0b9accb9b4ea5",
+      "name": "~/.agent-memory-mcp/memory.db",
+      "kind": "file",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_62f274785f284004",
+      "name": "memory_context_pack",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_74389a7b890341ab",
+      "name": "AGENT_MEMORY_DB",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_7d586c836a9648e6",
+      "name": "--db",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_83ec581cc771441a",
+      "name": "Three.js",
+      "kind": "file",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_a351686d4ad54562",
+      "name": "entities",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_a52a0247f9474765",
+      "name": "ui",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_a79dcae420ce4f64",
+      "name": "mcp",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_a7e5d6a1a0274722",
+      "name": "memory_store",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_ac1118f664c1409f",
+      "name": "agent-memory-mcp export --format graph",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_aeff7876642f43a3",
+      "name": "Claude Code",
+      "kind": "tool",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_b40bd5b2cf2240ae",
+      "name": "Cursor",
+      "kind": "tool",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_baefbde262184059",
+      "name": "FTS5",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_bc47ba316cb84f93",
+      "name": "uvx agent-memory-mcp serve",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_c210c281b3b74330",
+      "name": "superseded_by",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_c2f58ac64af74854",
+      "name": "relations",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_d4e4306f1ebc4a86",
+      "name": "site/app.js",
+      "kind": "file",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_dc460905f1804c62",
+      "name": "journal_mode",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_ded2542e623049fd",
+      "name": "auth",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_e04f877a87a944e2",
+      "name": "project-scope",
+      "kind": "concept",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_ed722b0ce6154652",
+      "name": "SQLite",
+      "kind": "tool",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    },
+    {
+      "id": "ent_fcbca4958ac54da7",
+      "name": "agent-memory-mcp",
+      "kind": "repo",
+      "project": "agent-memory-mcp",
+      "description": "",
+      "created_at": "2026-12-27T08:05:29+00:00",
+      "hop": 0
+    }
+  ],
+  "stats": {
+    "nodes": 42,
+    "edges": 63,
+    "memories": 10,
+    "entities": 32
+  }
+}
