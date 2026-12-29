@@ -78,7 +78,7 @@
     },
     {
       "id": "ent_4d3304dee3f040d1",
-      "label": "pip install agent-memory-mcp",
+      "label": "pip install git+https://github.com/HumeraShykh/agent-memory-mcp.git",
       "kind": "entity",
       "entity_kind": "tool",
       "project": "agent-memory-mcp",
@@ -190,7 +190,7 @@
     },
     {
       "id": "ent_bc47ba316cb84f93",
-      "label": "uvx agent-memory-mcp serve",
+      "label": "uvx --from git+https://github.com/HumeraShykh/agent-memory-mcp.git agent-memory-mcp serve",
       "kind": "entity",
       "entity_kind": "concept",
       "project": "agent-memory-mcp",
@@ -844,7 +844,7 @@
       "id": "mem_ee26b6c324a84c9d",
       "memory_type": "decision",
       "title": "Use newline-delimited JSON-RPC for MCP stdio",
-      "content": "Decision: implement a zero-bloat MCP JSON-RPC 2.0 stdio server using newline-delimited messages per the MCP spec. Support Content-Length framing as a compatibility fallback. No mandatory `mcp` SDK dependency so `pip install agent-memory-mcp` and `uvx agent-memory-mcp serve` work out of the box for Cursor, Claude Code, Codex, and Gemini CLI.",
+      "content": "Decision: implement a zero-bloat MCP JSON-RPC 2.0 stdio server using newline-delimited messages per the MCP spec. Support Content-Length framing as a compatibility fallback. No mandatory `mcp` SDK dependency so installing from GitHub with `pip install git+https://github.com/HumeraShykh/agent-memory-mcp.git` works out of the box for Cursor, Claude Code, Codex, and Gemini CLI.",
       "project": "agent-memory-mcp",
       "tags": [
         "decision",
@@ -1097,7 +1097,7 @@
     },
     {
       "id": "ent_4d3304dee3f040d1",
-      "name": "pip install agent-memory-mcp",
+      "name": "pip install git+https://github.com/HumeraShykh/agent-memory-mcp.git",
       "kind": "tool",
       "project": "agent-memory-mcp",
       "description": "",
@@ -1223,7 +1223,7 @@
     },
     {
       "id": "ent_bc47ba316cb84f93",
-      "name": "uvx agent-memory-mcp serve",
+      "name": "uvx --from git+https://github.com/HumeraShykh/agent-memory-mcp.git agent-memory-mcp serve",
       "kind": "concept",
       "project": "agent-memory-mcp",
       "description": "",

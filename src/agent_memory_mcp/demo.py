@@ -70,8 +70,9 @@ def seed_demo(store: MemoryStore, *, project: str = DEMO_PROJECT) -> dict[str, i
                 "Decision: implement a zero-bloat MCP JSON-RPC 2.0 stdio server using "
                 "newline-delimited messages per the MCP spec. Support Content-Length "
                 "framing as a compatibility fallback. No mandatory `mcp` SDK dependency "
-                "so `pip install agent-memory-mcp` and `uvx agent-memory-mcp serve` work "
-                "out of the box for Cursor, Claude Code, Codex, and Gemini CLI."
+                "so installing from GitHub with "
+                "`pip install git+https://github.com/HumeraShykh/agent-memory-mcp.git` "
+                "works out of the box for Cursor, Claude Code, Codex, and Gemini CLI."
             ),
             "tags": ["decision", "mcp", "stdio"],
             "importance": 0.9,

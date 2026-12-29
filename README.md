@@ -15,10 +15,12 @@
 
 Coding agents forget. `agent-memory-mcp` gives them a private, on-disk memory: typed notes, a knowledge graph, hybrid search, and a token-budgeted context pack. No cloud account. No mandatory API keys. One SQLite file.
 
+This project is not published on PyPI. The PyPI name `agent-memory-mcp` belongs to an unrelated Telegram memory package, so install from GitHub:
+
 ```bash
-pip install agent-memory-mcp
+pip install git+https://github.com/HumeraShykh/agent-memory-mcp.git
 # or
-uvx agent-memory-mcp serve
+uvx --from git+https://github.com/HumeraShykh/agent-memory-mcp.git agent-memory-mcp serve
 ```
 
 ## Why this exists
@@ -73,7 +75,7 @@ Override with `--db` or `AGENT_MEMORY_DB`.
 ## Install
 
 ```bash
-pip install agent-memory-mcp
+pip install git+https://github.com/HumeraShykh/agent-memory-mcp.git
 agent-memory-mcp init --demo
 agent-memory-mcp doctor
 ```
